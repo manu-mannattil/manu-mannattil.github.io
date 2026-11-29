@@ -23,7 +23,6 @@
   </div>
 </div>
 <div id="content">
-  <h1 class="title">Notes on Bash</h1>
   <h1 id="prevent-bash-ssh-completion-from-using-hosts-entries">Prevent Bash SSH completion from using hosts entries</h1>
   <p>By default, the <a href="https://github.com/scop/bash-completion/blob/master/completions/ssh">completion helper</a> for SSH from the <a href="https://github.com/scop/bash-completion/">Bash completion project</a> populates the hostname suggestions with entries from the hosts file located at <code>/etc/hosts</code>. This may not be very convenient if you use the hosts file to <a href="https://github.com/StevenBlack/hosts">block ads</a>. In such a case there would be a very large number of entries in <code>/etc/hosts</code>, none of which would be a host you would want to SSH into.</p>
   <p>The completion helper for SSH gets the host names from the <a href="https://github.com/scop/bash-completion/blob/36ceb272ddf7ef70b7fa79c5c3686080b1510054/bash_completion#L1920-L1934"><code>_known_hosts_real</code> utility function</a>. To prevent this function from using <code>/etc/hosts</code> entries, set the environment variable <code>BASH_COMPLETION_KNOWN_HOSTS_WITH_HOSTFILE</code> to an empty value. However, note that older versions of <code>_known_hosts_real</code> used the environment variable <code>COMP_KNOWN_HOSTS_WITH_HOSTFILE</code> for the same purpose.</p>
