@@ -2,7 +2,7 @@
 
 html {
   background: #ffffff;
-  color: #222222;
+  color: #202122;
   color-scheme: light;
   overflow-y: scroll;
 }
@@ -17,7 +17,7 @@ body {
 }
 
 ::selection {
-  background: #222222;
+  background: #202122;
   color: #ffffff;
 }
 
@@ -32,7 +32,6 @@ body {
   font-size: 1.3em;
   font-weight: bold;
   margin-bottom: 0.5em;
-  color: #000000;
 }
 
 #header .navigation a,
@@ -50,19 +49,19 @@ body {
 /* Headings */
 
 h1 {
-  color: #111111;
+  color: #101418;
   font-size: 1.2em;
   margin: 1.5em 0 0.25em;
 }
 
 h2 {
-  color: #111111;
+  color: #101418;
   font-size: 1.05em;
   margin: 1.5em 0 0.4em;
 }
 
 h3 {
-  color: #333333;
+  color: #404244;
   font-size: 1em;
   font-style: italic;
   font-weight: normal;
@@ -71,7 +70,7 @@ h3 {
 
 hr {
   border: 0;
-  border-top: 1px solid #999999;
+  border-top: 1px solid #a2a9b1;
   height: 0;
   margin: 2em 0;
   max-width: 10em;
@@ -80,7 +79,7 @@ hr {
 /* Links */
 
 a {
-  color: #0000cd;
+  color: #3366cc;
   text-decoration: underline;
 }
 
@@ -96,10 +95,11 @@ a.footnote-ref {
   line-height: 0;
 }
 
-/* PDF links */
+/* Link types */
 
+/* PDF links */
 a[href$=".pdf" i]::after {
-  content: " 📕";
+    content: " 📕";
 }
 
 /* Definition lists styled as LaTeX's \paragraph{...} */
@@ -132,7 +132,7 @@ dd > p:first-child {
 }
 
 #date, .date {
-  color: #555555;
+  color: #54595d;
   font-size: 95%;
   font-style: italic;
   margin: 2.5em 0;
@@ -153,9 +153,9 @@ details > summary {
 /* Note and contents */
 
 #note {
-  color: #663300;
-  background: #fff8dc;
-  border: 1px solid #b8860b;
+  color: #886425;
+  background: #fdf2d5;
+  border: 1px solid #ab7f2a;
   border-radius: 4px;
   font-weight: bold;
   padding: 0.25em 1em;
@@ -163,8 +163,8 @@ details > summary {
 }
 
 #contents {
-  background: #f5f5f5;
-  border: 1px solid #b0b0b0;
+  background: #e8eeff;
+  border: 1px solid #6485d1;
   border-radius: 4px;
   padding: 0.25em 1em;
   margin: 1.25em 0;
@@ -175,14 +175,14 @@ details > summary {
 img {
   display: block;
   margin: 0 auto;
-  border: 1px solid #999999;
+  border: 1px solid #a2a9b1;
   max-width: 100%;
   height: auto;
   box-sizing: border-box;
 }
 
 figcaption {
-  color: #555555;
+  color: #54595d;
   font-size: 95%;
   margin: 0.5em 0;
   text-align: center;
@@ -197,8 +197,8 @@ li {
 /* Code */
 
 pre, code {
-  background: #f5f5f5;
-  border: 1px solid #d3d3d3;
+  background: #f8f9fa;
+  border: 1px solid #dadde3;
   border-radius: 3px;
   font-family: "DejaVu Sans Mono", "Bitstream Vera Sans Mono",
     Menlo, Hack, "Lucida Console", Consolas, Monaco, monospace;
@@ -227,8 +227,8 @@ pre code {
 /* Quotations */
 
 blockquote {
-  border-left: 0.25em solid #999999;
-  color: #555555;
+  border-left: 0.25em solid #a2a9b1;
+  color: #54595d;
   margin-left: 0;
   margin-right: 0;
   padding-left: 1em;
@@ -241,22 +241,18 @@ table {
   font-size: 95%;
 }
 
-table tr {
-  background: #ffffff;
-}
-
-table tr:nth-child(even) {
-  background: #e8e8e8;
-}
-
 th {
-  background: #d0d0d0;
+  background: #eaecf0;
   font-weight: bold;
 }
 
 th, td {
-  border: 1px solid #999999;
+  border: 1px solid #a2a9b1;
   padding: 0.45em 0.8em;
+}
+
+tr:nth-child(even) {
+  background: #f8f9fa;
 }
 
 /* Pandoc defaults */
@@ -295,83 +291,75 @@ ul.task-list {
 
 @media screen and (prefers-color-scheme: dark) {
   html {
-    background: #161616;
-    color: #eeeeee;
+    background: #101418;
+    color: #eaecf0;
     color-scheme: dark;
   }
 
   ::selection {
-    background: #eeeeee;
-    color: #161616;
-  }
-
-  #header .root {
-    color: #ffffff;
+    background: #eaecf0;
+    color: #101418;
   }
 
   h1, h2 {
-    color: #ffffff;
+    color: #f8f9fa;
   }
 
   h3 {
-    color: #cccccc;
+    color: #c8ccd1;
   }
 
   hr {
-    border-color: #888888;
+    border-color: #72777d;
   }
 
   a {
-    color: #99bbff;
+    color: #88a3e8;
   }
 
   #date, .date {
-    color: #bbbbbb;
+    color: #a2a9b1;
   }
 
   #note {
-    color: #ffcc66;
-    background: #332a1c;
-    border-color: #b8860b;
+    color: #ca982e;
+    background: #2d2212;
+    border-color: #ab7f2a;
   }
 
   #contents {
-    background: #262626;
-    border-color: #777777;
+    background: #1b223d;
+    border-color: #6485d1;
   }
 
   img {
-    border-color: #888888;
+    border-color: #72777d;
   }
 
   figcaption {
-    color: #bbbbbb;
+    color: #a2a9b1;
   }
 
   pre, code {
-    background: #262626;
-    border-color: #555555;
+    background: #202122;
+    border-color: #404244;
   }
 
   blockquote {
-    color: #bbbbbb;
-    border-left-color: #888888;
-  }
-
-  table tr {
-    background: #161616;
-  }
-
-  table tr:nth-child(even) {
-    background: #303030;
+    color: #a2a9b1;
+    border-left-color: #72777d;
   }
 
   th {
-    background: #444444;
+    background: #27292d;
+  }
+
+  tr:nth-child(even) {
+    background: #202122;
   }
 
   th, td {
-    border-color: #888888;
+    border-color: #72777d;
   }
 }
 
@@ -381,7 +369,6 @@ ul.task-list {
   html {
     color: #000000;
     background: #ffffff;
-    color-scheme: light;
     overflow: visible;
   }
 
@@ -401,7 +388,7 @@ ul.task-list {
 
   #note, #contents,
   pre, code,
-  table tr, table tr:nth-child(even), th {
+  th, tr:nth-child(even) {
     background: transparent;
   }
 
